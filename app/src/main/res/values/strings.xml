@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CoC Quick Donator</string>
+    <string name="accessibility_service_description">Used solely for simulating taps and swipes inside Clash of Clans. This service does not inspect or collect on-screen content.</string>
+</resources>
